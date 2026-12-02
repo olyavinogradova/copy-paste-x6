@@ -1,0 +1,206 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		A00000000000000000000001 /* QuickClipboardApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00000000000000000000011; };
+		A00000000000000000000002 /* ClipboardPanel.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00000000000000000000012; };
+		A00000000000000000000003 /* Clipboard.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00000000000000000000013; };
+		A00000000000000000000004 /* GlobalShortcut.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00000000000000000000014; };
+		A00000000000000000000005 /* Carbon.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = A00000000000000000000015; };
+		A00000000000000000000006 /* Clipboard.swift in Test Sources */ = {isa = PBXBuildFile; fileRef = A00000000000000000000013; };
+		A00000000000000000000007 /* ClipboardTests.swift in Test Sources */ = {isa = PBXBuildFile; fileRef = A00000000000000000000016; };
+		A00000000000000000000008 /* SlotStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = A0000000000000000000001A; };
+		A00000000000000000000009 /* SlotEditorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A0000000000000000000001B; };
+		A0000000000000000000000A /* SlotStore.swift in Test Sources */ = {isa = PBXBuildFile; fileRef = A0000000000000000000001A; };
+		A0000000000000000000000B /* SlotStoreTests.swift in Test Sources */ = {isa = PBXBuildFile; fileRef = A0000000000000000000001C; };
+		A0000000000000000000000C /* ClipboardPanel.swift in Test Sources */ = {isa = PBXBuildFile; fileRef = A00000000000000000000012; };
+		A0000000000000000000000D /* SlotEditorView.swift in Test Sources */ = {isa = PBXBuildFile; fileRef = A0000000000000000000001B; };
+		A0000000000000000000000E /* GlobalShortcut.swift in Test Sources */ = {isa = PBXBuildFile; fileRef = A00000000000000000000014; };
+		A0000000000000000000000F /* Carbon.framework in Test Frameworks */ = {isa = PBXBuildFile; fileRef = A00000000000000000000015; };
+		A00000000000000000000010 /* ClipboardSaveTests.swift in Test Sources */ = {isa = PBXBuildFile; fileRef = A0000000000000000000001D; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		A00000000000000000000011 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuickClipboardApp.swift; sourceTree = "<group>"; };
+		A00000000000000000000012 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClipboardPanel.swift; sourceTree = "<group>"; };
+		A00000000000000000000013 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Clipboard.swift; sourceTree = "<group>"; };
+		A00000000000000000000014 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GlobalShortcut.swift; sourceTree = "<group>"; };
+		A00000000000000000000015 = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Carbon.framework; path = System/Library/Frameworks/Carbon.framework; sourceTree = SDKROOT; };
+		A00000000000000000000016 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClipboardTests.swift; sourceTree = "<group>"; };
+		A00000000000000000000017 = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		A00000000000000000000018 = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = QuickClipboard.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		A00000000000000000000019 = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = QuickClipboardTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		A0000000000000000000001A = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SlotStore.swift; sourceTree = "<group>"; };
+		A0000000000000000000001B = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SlotEditorView.swift; sourceTree = "<group>"; };
+		A0000000000000000000001C = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SlotStoreTests.swift; sourceTree = "<group>"; };
+		A0000000000000000000001D = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClipboardSaveTests.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		A00000000000000000000021 = {isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (A00000000000000000000005, ); runOnlyForDeploymentPostprocessing = 0; };
+		A00000000000000000000022 = {isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (A0000000000000000000000F, ); runOnlyForDeploymentPostprocessing = 0; };
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		A00000000000000000000031 = {
+			isa = PBXGroup;
+			children = (A00000000000000000000032, A00000000000000000000033, A00000000000000000000015, A00000000000000000000034, );
+			sourceTree = "<group>";
+		};
+		A00000000000000000000032 = {
+			isa = PBXGroup;
+			children = (A00000000000000000000011, A00000000000000000000012, A00000000000000000000013, A00000000000000000000014, A00000000000000000000017, A0000000000000000000001A, A0000000000000000000001B, );
+			path = QuickClipboard;
+			sourceTree = "<group>";
+		};
+		A00000000000000000000033 = {
+			isa = PBXGroup;
+			children = (A00000000000000000000016, A0000000000000000000001C, A0000000000000000000001D, );
+			path = QuickClipboardTests;
+			sourceTree = "<group>";
+		};
+		A00000000000000000000034 = {
+			isa = PBXGroup;
+			children = (A00000000000000000000018, A00000000000000000000019, );
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		A00000000000000000000041 = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A00000000000000000000082;
+			buildPhases = (A00000000000000000000061, A00000000000000000000021, );
+			buildRules = ();
+			dependencies = ();
+			name = QuickClipboard;
+			productName = QuickClipboard;
+			productReference = A00000000000000000000018;
+			productType = "com.apple.product-type.application";
+		};
+		A00000000000000000000042 = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A00000000000000000000083;
+			buildPhases = (A00000000000000000000062, A00000000000000000000022, );
+			buildRules = ();
+			dependencies = ();
+			name = QuickClipboardTests;
+			productName = QuickClipboardTests;
+			productReference = A00000000000000000000019;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		A00000000000000000000051 = {
+			isa = PBXProject;
+			attributes = {LastSwiftUpdateCheck = 1620; LastUpgradeCheck = 1620; };
+			buildConfigurationList = A00000000000000000000081;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (en, Base, );
+			mainGroup = A00000000000000000000031;
+			productRefGroup = A00000000000000000000034;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (A00000000000000000000041, A00000000000000000000042, );
+		};
+/* End PBXProject section */
+
+/* Begin PBXSourcesBuildPhase section */
+		A00000000000000000000061 = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (A00000000000000000000001, A00000000000000000000002, A00000000000000000000003, A00000000000000000000004, A00000000000000000000008, A00000000000000000000009, );
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A00000000000000000000062 = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (A00000000000000000000006, A00000000000000000000007, A0000000000000000000000A, A0000000000000000000000B, A0000000000000000000000C, A0000000000000000000000D, A0000000000000000000000E, A00000000000000000000010, );
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		A00000000000000000000071 = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Manual;
+				MACOSX_DEPLOYMENT_TARGET = 15.0;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = macosx;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		A00000000000000000000072 = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Manual;
+				MACOSX_DEPLOYMENT_TARGET = 15.0;
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		A00000000000000000000073 = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = QuickClipboard/Info.plist;
+				PRODUCT_BUNDLE_IDENTIFIER = org.quickclipboard;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+			};
+			name = Debug;
+		};
+		A00000000000000000000074 = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = QuickClipboard/Info.plist;
+				PRODUCT_BUNDLE_IDENTIFIER = org.quickclipboard;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+			};
+			name = Release;
+		};
+		A00000000000000000000075 = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				GENERATE_INFOPLIST_FILE = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = org.quickclipboard.tests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+			};
+			name = Debug;
+		};
+		A00000000000000000000076 = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				GENERATE_INFOPLIST_FILE = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = org.quickclipboard.tests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		A00000000000000000000081 = {isa = XCConfigurationList; buildConfigurations = (A00000000000000000000071, A00000000000000000000072, ); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+		A00000000000000000000082 = {isa = XCConfigurationList; buildConfigurations = (A00000000000000000000073, A00000000000000000000074, ); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+		A00000000000000000000083 = {isa = XCConfigurationList; buildConfigurations = (A00000000000000000000075, A00000000000000000000076, ); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+/* End XCConfigurationList section */
+	};
+	rootObject = A00000000000000000000051;
+}
